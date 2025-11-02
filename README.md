@@ -1,5 +1,6 @@
 ## Проект по курсу System Design 2025
 - схема https://app.diagrams.net/#G1ZmRJ5LRRFAmD-se9SyyQ4232OCjZHaLY#%7B%22pageId%22%3A%22m1w7S_AMzuUM7NPfwQDJ%22%7D
+- [[system-design-2025-map.excalidraw]]
 ### Сервис объявлений с доставкой и проведением оплаты
 1. [краткое описание и ссылка на актуальную диаграмму](main-project-system-design.md)
 2. (ДЗ 1 + ДЗ 2) [подробное текстовое описание и схема по версиям](details-description.md)
