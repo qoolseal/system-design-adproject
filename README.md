@@ -10,5 +10,6 @@
 5. [Конфигурации Gateway API и Service Discovery](service-discovery-and-gateway.md)
 6. [Проектирование БД, кэша, CDN](data-base-and-cache-architecture.md)
 7. [Работа с требованиями системы и сценарии критических ситуаций](system-requirements-and-scenarios.md)
-8. [Безопасность системы](security-architecture.md)
-9. [Разработка инфраструктуры и CI/CD пайплайна для развертывания приложения](iac-cicd-pipeline.md)
+8. [План DR](dr-plan.md)
+9. [Безопасность системы](security-architecture.md)
+10. [Разработка инфраструктуры и CI/CD пайплайна для развертывания приложения](iac-cicd-pipeline.md)
