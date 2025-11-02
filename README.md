@@ -3,8 +3,8 @@
 >  [архитектурная схема](system-design-2025-map.png)
 
 
-1. [подробное текстовое описание и схема по версиям](details-description.md)
-2. [описание метрик и шаблон профиля производительности](metrics-profile-template.md)
+1. [Подробное текстовое описание: ФТ, НФТ, отказоустойчивость](details-description.md)
+2. [Описание метрик и шаблон профиля производительности](metrics-profile-template.md)
 3. [Обоснование выбора способов связи микросервисов](network-realisation.md) - REST, gRPC, WebSockets, Kafka
 4. [Спецификация RESTful API](restful-spec-order-service.yml) 
 5. [Конфигурации Gateway API и Service Discovery](service-discovery-and-gateway.md)
